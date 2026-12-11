@@ -41,7 +41,7 @@ CMD mkdir -p /home/source/TMessagesProj/build/outputs/apk && \
              /home/source/TMessagesProj/build/outputs/mapping/TMessagesProj_AppStandalone && \
     cp -R /home/source/. /home/gradle && \
     cd /home/gradle && \
-    gradle --parallel \
+    gradle --no-parallel \
         :TMessagesProj_App:bundleBundleAfatRelease \
         :TMessagesProj_AppStandalone:assembleAfatStandalone \
         :TMessagesProj_AppHuawei:assembleAfatRelease --stacktrace && \
