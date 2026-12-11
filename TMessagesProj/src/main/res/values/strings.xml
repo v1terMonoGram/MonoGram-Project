@@ -12175,4 +12175,5 @@
     <string name="AdsInfoCompactLaunchTitle">Easy to Launch</string>
     <string name="AdsInfoCompactLaunchText">Anyone can launch ads — even with minimal budgets.</string>
     <string name="AdsInfoCompactButton">Launch your Ad</string>
+    <string name="QRCodePermissionNoCameraWithHint">MonoGram needs access to your camera to scan QR codes. Please enable camera permission in your device settings.</string>
 </resources>
