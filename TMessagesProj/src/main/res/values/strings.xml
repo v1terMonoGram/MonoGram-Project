@@ -142,7 +142,7 @@
     <string name="PaymentConnectionFailed">Unable to reach payment server. Please check your internet connection and try again.</string>
     <string name="PaymentConfirmationError">There was an error during payment confirmation.</string>
     <string name="PaymentWarning">Warning</string>
-    <string name="PaymentWarningText">Neither Telegram, nor %1$s will have access to your credit card information. Credit card details will be handled only by the payment system, %2$s.\n\nPayments will go directly to the developer of %1$s. MonoGram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of %1$s or your bank.</string>
+    <string name="PaymentWarningText">Neither MonoGram, nor %1$s will have access to your credit card information. Credit card details will be handled only by the payment system, %2$s.\n\nPayments will go directly to the developer of %1$s. MonoGram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of %1$s or your bank.</string>
     <string name="PaymentPassword">Password &amp; Email</string>
     <string name="PaymentPasswordTitle">Password</string>
     <string name="PaymentPasswordEnter">Enter a password</string>
@@ -1277,7 +1277,7 @@
     <string name="SendingVideoStatus">sending a video...</string>
     <string name="RecordingVideoStatus">recording a video...</string>
     <string name="SendingFile">sending a file...</string>
-    <string name="GotAQuestion">Got a question\nabout Telegram?</string>
+    <string name="GotAQuestion">Got a question\nabout MonoGram?</string>
     <string name="ChatGallery">Gallery</string>
     <string name="ChatLocation">Location</string>
     <string name="ChatSticker">Sticker</string>
@@ -1354,7 +1354,7 @@
     <string name="ReportSpamUserNoCaps">Block User</string>
     <string name="ReportSpamNoCaps">Report Spam</string>
     <string name="ReportSpamAndLeaveNoCaps">Report Spam and Leave</string>
-    <string name="BlockUserAlert">Do you want to block **%1$s** from messaging and calling you on Telegram?</string>
+    <string name="BlockUserAlert">Do you want to block **%1$s** from messaging and calling you on MonoGram?</string>
     <string name="BlockUserReplyAlert">Do you want to block messages from **%1$s**?</string>
     <string name="ReportSpamAlert">Are you sure you want to report spam from this user?</string>
     <string name="ReportSpamAlertGroup">Are you sure you want to report spam from this group?</string>
@@ -1579,7 +1579,7 @@
     <string name="URL">URL</string>
     <string name="MapPreviewProvider">Map Preview Provider</string>
     <string name="MapPreviewProviderTitle">Map preview provider</string>
-    <string name="MapPreviewProviderTelegram">Telegram</string>
+    <string name="MapPreviewProviderTelegram">MonoGram</string>
     <string name="MapPreviewProviderGoogle">Google</string>
     <string name="MapPreviewProviderYandex">Yandex</string>
     <string name="MapPreviewProviderNobody">No previews</string>
@@ -2083,7 +2083,7 @@
     <string name="UsernameInvalidShortPurchase">A username must have at least 5 characters.\nHowever, it is currently available for purchase. **Learn more…**</string>
     <string name="UsernameInvalidLong">The username must not exceed 32 characters.</string>
     <string name="UsernameInvalidStartNumber">Sorry, a username can\'t start with a number.</string>
-    <string name="UsernameHelp">You can choose a username on **Telegram**. If you do, other people will be able to find you by this username and contact you without knowing your phone number.\n\nYou can use **a–z**, **0–9** and underscores. Minimum length is **5** characters.</string>
+    <string name="UsernameHelp">You can choose a username on **MonoGram**. If you do, other people will be able to find you by this username and contact you without knowing your phone number.\n\nYou can use **a–z**, **0–9** and underscores. Minimum length is **5** characters.</string>
     <string name="UsernameHelpLink">This link opens a chat with you:\n%1$s</string>
     <string name="UsernameChecking">Checking username...</string>
     <string name="UsernameAvailable">%1$s is available.</string>
@@ -2183,7 +2183,7 @@
     <string name="NoReactionsFound">No reactions found</string>
     <string name="NoEffectsFound">No effects found</string>
     <string name="EmojiSuggestions">Emoji suggestions</string>
-    <string name="EmojiSuggestionsInfo">**Telegram** lets you find emoji by thousands of keywords, but there is always something missing. If you want to suggest a new emoji replacement, you can help us by visiting:</string>
+    <string name="EmojiSuggestionsInfo">**MonoGram** lets you find emoji by thousands of keywords, but there is always something missing. If you want to suggest a new emoji replacement, you can help us by visiting:</string>
     <string name="EmojiSuggestionsUrl">https://translations.telegram.org/%1$s/emoji</string>
     <string name="Masks">Masks</string>
     <string name="MasksInfo">You can add masks to photos you send. To do this, open the photo editor before sending a photo.</string>
@@ -2385,7 +2385,7 @@
     <string name="NotificationsAndSounds">Notifications and Sounds</string>
     <string name="CustomNotifications">Custom Notifications</string>
     <string name="ProfilePopupNotification">Popup notifications</string>
-    <string name="ProfilePopupNotificationInfo">New messages from this contact will appear on your screen when you are not using Telegram.</string>
+    <string name="ProfilePopupNotificationInfo">New messages from this contact will appear on your screen when you are not using MonoGram.</string>
     <string name="NotificationsLed">LED</string>
     <string name="NotificationsLedColor">Color</string>
     <string name="ColorBlue">Blue</string>
@@ -2468,7 +2468,7 @@
     <string name="MessagesSettings">Messages</string>
     <string name="SendByEnter">Send by Enter</string>
     <string name="Events">Events</string>
-    <string name="ContactJoined">Contact joined Telegram</string>
+    <string name="ContactJoined">Contact joined MonoGram</string>
     <string name="PinnedMessages">Pinned Messages</string>
     <string name="TranslateMessages">Translate Messages</string>
     <string name="ShowTranslateButton">Show Translate Button</string>
@@ -2773,7 +2773,7 @@
     <string name="AuthAnotherClientInfo2">Run MonoGram Desktop to get the QR code.</string>
     <string name="AuthAnotherClientInfo3">Scan the QR code to connect your account.</string>
     <string name="AuthAnotherClientUrl">This code can be used to allow someone to log in to your MonoGram account.\n\nTo confirm MonoGram login, please go to Settings &gt; Devices &gt; Scan QR and scan the code.</string>
-    <string name="rmissionNoCameraWithHint">**Telegram** needs camera access so that you can scan QR codes. Tap Settings -> Permissions, and turn **Camera** on.</string>
+    <string name="rmissionNoCameraWithHint">**MonoGram** needs camera access so that you can scan QR codes. Tap Settings -> Permissions, and turn **Camera** on.</string>
     <string name="SetProfilePhoto">Set Profile Photo</string>
     <string name="AppUpdate">Update MonoGram</string>
     <string name="AppUpdateBeta">Update MonoGram Beta</string>
@@ -2814,7 +2814,7 @@
     <string name="ChannelTitleChanged">Channel title updated.</string>
     <string name="ChannelDescriptionChanged">Channel description updated.</string>
     <string name="CheckPhoneNumber">Is %1$s still your number?</string>
-    <string name="CheckPhoneNumberInfo">Keep your number up to date to ensure you can always log into Telegram. **Learn more**</string>
+    <string name="CheckPhoneNumberInfo">Keep your number up to date to ensure you can always log into MonoGram. **Learn more**</string>
     <string name="CheckPhoneNumberLearnMoreUrl">https://telegram.org/faq#q-i-have-a-new-phone-number-what-do-i-do</string>
     <string name="CheckPhoneNumberYes">Yes</string>
     <string name="CheckPhoneNumberYes2">👍 Yes</string>
@@ -4124,11 +4124,11 @@
     <string name="ErrorSendRestrictedPrivacyVoiceMessages">Sorry, you can\'t send voice messages to this user because of their privacy settings.</string>
     <string name="ErrorSendRestrictedPrivacyVideoMessages">Sorry, you can\'t send video messages to this user because of their privacy settings.</string>
     <string name="UnableForward">Unable to forward</string>
-    <string name="TosDecline">We\'re very sorry, but this means you can\'t sign up for MonoGram.\n\nUnlike others, we don\'t use your data for ad targeting or other commercial purposes. MonoGram only stores the information it needs to function as a feature-rich cloud service. You can adjust how we use your data (e.g., delete synced contacts) in Privacy &amp; Security settings.\n\nBut if you\'re generally not OK with Telegram\'s modest requirements, it won\'t be possible for us to provide you with this service.</string>
+    <string name="TosDecline">We\'re very sorry, but this means you can\'t sign up for MonoGram.\n\nUnlike others, we don\'t use your data for ad targeting or other commercial purposes. MonoGram only stores the information it needs to function as a feature-rich cloud service. You can adjust how we use your data (e.g., delete synced contacts) in Privacy &amp; Security settings.\n\nBut if you\'re generally not OK with MonoGram\'s modest requirements, it won\'t be possible for us to provide you with this service.</string>
     <string name="TosAgeTitle">Age Verification</string>
     <string name="PrivacyPolicyAndTerms">Privacy Policy and Terms of Service</string>
     <string name="TosAgeText">Tap Agree to confirm that you are %1$s or over.</string>
-    <string name="TosUpdateDecline">We\'re very sorry, but this means we must part ways here. Unlike others, we don\'t use your data for ad targeting or other commercial purposes. MonoGram only stores the information it needs to function as a feature-rich cloud service. You can adjust how we use your data (e.g., delete synced contacts) in Privacy &amp; Security settings.\n\nBut if you\'re generally not OK with Telegram\'s modest needs, it won\'t be possible for us to provide this service. You can deactivate your account now — or look around some more and deactivate it later if you feel you\'re not happy with the way we use your data.</string>
+    <string name="TosUpdateDecline">We\'re very sorry, but this means we must part ways here. Unlike others, we don\'t use your data for ad targeting or other commercial purposes. MonoGram only stores the information it needs to function as a feature-rich cloud service. You can adjust how we use your data (e.g., delete synced contacts) in Privacy &amp; Security settings.\n\nBut if you\'re generally not OK with MonoGram\'s modest needs, it won\'t be possible for us to provide this service. You can deactivate your account now — or look around some more and deactivate it later if you feel you\'re not happy with the way we use your data.</string>
     <string name="TosDeclineDeleteAccount">Warning, this will irreversibly delete your MonoGram account along with all the data you store in the MonoGram cloud.\n\nImportant: You can Cancel now and export your data before deleting your account instead of losing it all. (To do this, open the latest version of MonoGram Desktop and go to Settings &gt; Export MonoGram Data.)</string>
     <!--permissions-->
     <string name="PermissionStorageWithHint">**MonoGram** needs storage access so you can send and save photos, videos, music and other media. Tap Settings -> Permissions, and turn **Files and media** on.</string>
@@ -4146,7 +4146,7 @@
     <string name="PermissionNoStorageAvatar">**MonoGram** needs storage access so you can upload profile picture. Tap Settings -> Permissions, and turn **Files and media** on.</string>
     <string name="PermissionNoAudioStorageStory">**MonoGram** needs access to music files to upload with your story. Tap Settings -> Permissions, and turn **Music and Audio** on.</string>
     <string name="PermissionDrawAboveOtherApps">MonoGram needs access to draw above other apps to play videos in Picture-in-Picture mode.</string>
-    <string name="PermissionDrawAboveOtherAppsGroupCall">Overlay mode lets you use push-to-talk and see who is talking even when you are outside of Telegram.</string>
+    <string name="PermissionDrawAboveOtherAppsGroupCall">Overlay mode lets you use push-to-talk and see who is talking even when you are outside of MonoGram.</string>
     <string name="PermissionOpenSettings">SETTINGS</string>
     <string name="PermissionXiaomiLockscreen">Please allow MonoGram to be shown on the lock screen so that calls can work properly.</string>
     <string name="PermissionFSILockscreen">Please allow MonoGram to be shown on the lock screen so that calls can work properly.</string>
@@ -4618,7 +4618,7 @@
     <string name="VoipHideEmoji">Hide Emoji</string>
     <string name="VoipMyMicrophoneState">Your microphone is turned off</string>
     <string name="NoRtmpStreamFromAppOwner">**Oops!** MonoGram doesn\'t see any stream coming from your streaming app.\n\nPlease make sure you entered the right Server URL and Stream Key in your app.</string>
-    <string name="NoRtmpStreamFromAppViewer">%1$s is currently not broadcasting live stream data to Telegram.</string>
+    <string name="NoRtmpStreamFromAppViewer">%1$s is currently not broadcasting live stream data to MonoGram.</string>
     <!--invite links-->
     <string name="ManageInviteLinks">Manage Invite Links</string>
     <string name="ManageLinksInfoHelp">You can create additional invite links that have a limited time or number of uses.</string>
@@ -5283,7 +5283,7 @@
     <string name="ChatThemeSaveDialogText">Do you want to apply the new theme for this chat?</string>
     <string name="ChatThemeSaveDialogApply">Apply</string>
     <string name="ChatThemeSaveDialogDiscard">Discard</string>
-    <string name="OptimizingTelegram">Optimizing Telegram...</string>
+    <string name="OptimizingTelegram">Optimizing MonoGram...</string>
     <string name="OptimizingTelegramDescription1">This may take a while, depending on the size of the database. Please keep the app open until the process is finished.</string>
     <string name="OptimizingTelegramDescription2">Sorry for the inconvenience.</string>
     <string name="EnjoyngAnimations">**oo** watching %1$s</string>
@@ -5567,8 +5567,8 @@
     <string name="YourPasswordReset">Your password was successfully deactivated</string>
     <string name="CreatePassword">Create a Password</string>
     <string name="CreatePasscode">Create a passcode</string>
-    <string name="CreatePasscodeInfoPIN">Please enter any 4 digits that you will use to unlock Telegram.</string>
-    <string name="CreatePasscodeInfoPassword">Please enter the password you will use to unlock Telegram.</string>
+    <string name="CreatePasscodeInfoPIN">Please enter any 4 digits that you will use to unlock MonoGram.</string>
+    <string name="CreatePasscodeInfoPassword">Please enter the password you will use to unlock MonoGram.</string>
     <string name="PasscodeReinstallNotice">If you forget your passcode, you\'ll need to **reinstall** the app. All secret chats will be lost.</string>
     <string name="EditNumberInfo">Do you want to edit your number?\n\n**%1$s**\n\nIf the number above is correct, please wait for the verification code.</string>
     <string name="ReportChatIllegalDrugs">Illegal Drugs</string>
@@ -5690,7 +5690,7 @@
     <string name="PremiumPreviewEmoji">Animated Emoji</string>
     <string name="PremiumPreviewEmojiDescription">Include animated emoji from different emoji sets in any message you send.</string>
     <string name="PremiumPreviewProfileBadge">Profile Badge</string>
-    <string name="PremiumPreviewProfileBadgeDescription">A badge next to your name showing that you are helping support Telegram.</string>
+    <string name="PremiumPreviewProfileBadgeDescription">A badge next to your name showing that you are helping support MonoGram.</string>
     <string name="PremiumPreviewPaidMessages">Paid Messages</string>
     <string name="PremiumPreviewPaidMessagesDescription">Charge a fee for messages from non-contacts or new senders.</string>
     <string name="PremiumPreviewAnimatedProfiles">Animated Profile Pictures</string>
@@ -5808,7 +5808,7 @@
     <string name="ReportAd">Report Ad</string>
     <string name="ReportAdLearnMore">Learn more about our [Ad Policies and Guidelines.](https://ads.telegram.org/guidelines)</string>
     <string name="AdReported">We will review this ad to ensure it matches our **Ad Policies and Guidelines.**</string>
-    <string name="AdHidden">You will no longer see ads from Telegram.</string>
+    <string name="AdHidden">You will no longer see ads from MonoGram.</string>
     <string name="BioLimitTitle">Bio</string>
     <string name="BioLimitSubtitle">Add more symbols and use links in your bio.</string>
     <string name="AppIcon">App Icon</string>
@@ -6149,7 +6149,7 @@
     <string name="ActionSuggestPhotoShort">Suggested profile photo</string>
     <string name="ActionSuggestVideoShort">Suggested profile video</string>
     <string name="SetAsMyPhoto">Set as My Photo</string>
-    <string name="InviteToTelegramShort">Invite To Telegram</string>
+    <string name="InviteToTelegramShort">Invite To MonoGram</string>
     <string name="ActionAttachMenuBotAllowed">You allowed this bot to message you when you added it to your attachment menu</string>
     <string name="ActionRequestedPeer">You shared un1 with un2</string>
     <string name="ActionRequestedPeerUserPlural_one">You shared a user with un2</string>
@@ -6738,7 +6738,7 @@
     <string name="ViewStory">View Story</string>
     <string name="StoryPeriodPremium_one">Subscribe to **MonoGram Premium** to make your stories disappear after %d hour.</string>
     <string name="StoryPeriodPremium_other">Subscribe to **MonoGram Premium** to make your stories disappear after %d hours.</string>
-    <string name="StoryUnsupported">This story is not supported by your version of Telegram.</string>
+    <string name="StoryUnsupported">This story is not supported by your version of MonoGram.</string>
     <string name="StoryReplyDisabled">You can’t reply to this story</string>
     <string name="StorySharedTo">Story forwarded to **%s**.</string>
     <string name="StorySharedToSavedMessages">Story forwarded to **Saved Messages**</string>
@@ -7058,8 +7058,8 @@
     <string name="BoostingGiveawayDeleteMsgText">Deleting this message won\'t cancel the giveaway - the winners will still be selected on **%s**.\n\nOnce deleted, the Giveaway Announcement cannot be restored.</string>
     <string name="BoostingGiveawayServiceWinnersSelected_one">%d winner of the giveaway were randomly selected by MonoGram and received private message with giftcode.</string>
     <string name="BoostingGiveawayServiceWinnersSelected_other">%d winners of the giveaway were randomly selected by MonoGram and received private messages with giftcodes.</string>
-    <string name="BoostingStarsGiveawayServiceWinnersSelected_one">%1$d winner of the giveaway were randomly selected by Telegram.</string>
-    <string name="BoostingStarsGiveawayServiceWinnersSelected_other">%1$d winners of the giveaway were randomly selected by Telegram.</string>
+    <string name="BoostingStarsGiveawayServiceWinnersSelected_one">%1$d winner of the giveaway were randomly selected by MonoGram.</string>
+    <string name="BoostingStarsGiveawayServiceWinnersSelected_other">%1$d winners of the giveaway were randomly selected by MonoGram.</string>
     <string name="BoostingGiveawayServiceUndistributed_one">%d undistributed link codes were forwarded to channel administrators.</string>
     <string name="BoostingGiveawayServiceUndistributed_other">%d undistributed links codes were forwarded to channel administrators.</string>
     <string name="BoostingGiveawayServiceUndistributedGroup_one">%d undistributed link codes were forwarded to group administrators.</string>
@@ -7338,8 +7338,8 @@
     <string name="BoostingStarsGiveawayResultsMsgAllWinnersReceivedLinks_other">All winners received a total of %d Stars.</string>
     <string name="BoostingGiveawayResultsMsgAllAndMoreWinners_one">**And %1$d more!**</string>
     <string name="BoostingGiveawayResultsMsgAllAndMoreWinners_other">**And %1$d more!**</string>
-    <string name="BoostingGiveawayResultsMsgWinnersTitle_one">%1$d winner of the **Giveaway** was randomly selected by Telegram.</string>
-    <string name="BoostingGiveawayResultsMsgWinnersTitle_other">%1$d winners of the **Giveaway** were randomly selected by Telegram.</string>
+    <string name="BoostingGiveawayResultsMsgWinnersTitle_one">%1$d winner of the **Giveaway** was randomly selected by MonoGram.</string>
+    <string name="BoostingGiveawayResultsMsgWinnersTitle_other">%1$d winners of the **Giveaway** were randomly selected by MonoGram.</string>
     <string name="BoostingGiveawayMsgInfoPlural1_one">**%1$d** MonoGram Premium</string>
     <string name="BoostingGiveawayMsgInfoPlural1_other">**%1$d** MonoGram Premium</string>
     <string name="BoostingGiveawayMsgInfoPlural2_one">Subscription for %2$s.</string>
@@ -7403,7 +7403,7 @@
     <string name="BoostingRemoveRestrictionsSuccessSubTitle">Now you can send messages in it.</string>
     <string name="BoostingRemoveRestrictionsSubtitle_one">Boost the group **%1$d** time to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features.</string>
     <string name="BoostingRemoveRestrictionsSubtitle_other">Boost the group **%1$d** times to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features.</string>
-    <string name="BotWebAppDisclaimerSubtitle">You are about to use a mini app operated by an independent party **not affiliated with Telegram**. You must agree to the Terms of Use of mini apps to continue.</string>
+    <string name="BotWebAppDisclaimerSubtitle">You are about to use a mini app operated by an independent party **not affiliated with MonoGram**. You must agree to the Terms of Use of mini apps to continue.</string>
     <string name="BotWebAppDisclaimerCheck">I agree to the **Terms of Use**</string>
     <string name="StoryPinnedToPostsDescription">Saved stories can be viewed by others on the channel’s profile until an admin removes them.</string>
     <string name="YouBoostedChannel">You boosted the channel</string>
@@ -9530,7 +9530,7 @@
     <string name="Gift2CollectionNumberBy_one">Collectible #%1$d by **%2$s**</string>
     <string name="Gift2CollectionNumberBy_other">Collectible #%1$d by **%2$s**</string>
     <string name="Gift2Owner">Owner</string>
-    <string name="Gift2Host">Telegram</string>
+    <string name="Gift2Host">MonoGram</string>
     <string name="Gift2HostAddress">Owner</string>
     <string name="Gift2CantDoTitle">Action Locked</string>
     <string name="Gift2CantDoText">Transfer this gift to your MonoGram account on Fragment to unlock this action.</string>
@@ -9812,7 +9812,7 @@
     <string name="Gift2ExportTONUpdateRequiredTitle">Update required</string>
     <string name="Gift2ExportTONUpdateRequiredText">Please update your MonoGram application to the latest version.</string>
     <string name="Gift2ExportTONFragmentTitle">Manage with Fragment</string>
-    <string name="Gift2ExportTONFragmentText">You can use Fragment, a third-party service, to transfer **%s** to your TON account. After that, you can manage it as an NFT with any TON wallet outside Telegram.\n\nYou can also move such NFTs back to your MonoGram account via Fragment.</string>
+    <string name="Gift2ExportTONFragmentText">You can use Fragment, a third-party service, to transfer **%s** to your TON account. After that, you can manage it as an NFT with any TON wallet outside MonoGram.\n\nYou can also move such NFTs back to your MonoGram account via Fragment.</string>
     <string name="Gift2ExportTONFragmentOpen">Open Fragment</string>
     <string name="Gift2RarityHint">Only %s of such collectibles have this attribute</string>
     <string name="Gift2Refunded">This gift was downgraded because a request to refund the payment related to this gift was made, and the money was returned.</string>
@@ -10370,7 +10370,7 @@
     <string name="Gift2CollectionAll">All Gifts</string>
     <string name="ProfileGiftsAdd">Add Gifts</string>
     <string name="AgeVerificationTitle">Age Verification</string>
-    <string name="AgeVerificationTextGB">To access such content, you must confirm that you are at least **18** years old as required by UK law.\n\nThis is a one-time process using your phone\'s camera. Your selfie will not be stored by Telegram.</string>
+    <string name="AgeVerificationTextGB">To access such content, you must confirm that you are at least **18** years old as required by UK law.\n\nThis is a one-time process using your phone\'s camera. Your selfie will not be stored by MonoGram.</string>
     <string name="AgeVerificationButton">Verify My Age</string>
     <string name="AgeVerificationFailedTitle">Age Check Failed</string>
     <string name="AgeVerificationFailedText">Sorry, you can\'t view 18+ content.</string>
@@ -11645,7 +11645,7 @@
     <string name="WalletOutgoingTransfer">Outgoing transfer</string>
     <string name="WalletIncomingTransferNft">Incoming collectible</string>
     <string name="WalletOutgoingTransferNft">Outgoing collectible</string>
-    <string name="WalletTransactionTelegram">Telegram</string>
+    <string name="WalletTransactionTelegram">MonoGram</string>
     <string name="WalletMovedFromProfile">moved from profile</string>
     <string name="WalletMovedToProfile">moved to profile</string>
     <string name="WalletTransferStatusFailed">failed</string>
